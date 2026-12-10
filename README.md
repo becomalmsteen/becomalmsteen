@@ -15,12 +15,13 @@
 
 
 
-### tecnologias  ##web
+### tecnologias  
+## web
 [![My Skills](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)
 
 [projeto](https://www.teste-site.vps8301.panel.icontainer.cloud/)
 
-
+[![My Skills](https://skillicons.dev/icons?i=js,vite,tailwind,css,nginx,mysql,)](https://skillicons.dev)
 
 <!--
 **becomalmsteen/becomalmsteen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
