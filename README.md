@@ -1,8 +1,27 @@
 ## Hello WORLD👋
 ## BORA CODAR?
-![café](https://horadecodar.com.br/wp-content/uploads/2023/04/Linguagem-Python-1024x680.jpg)
+<img src="https://horadecodar.com.br/wp-content/uploads/2023/04/Linguagem-Python-1024x680.jpg" width="200">
+
 ## JÁ TA PRONTO?
-![café](https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original)
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" width="200">
+
+--------
+
+
+| Formação | Curso | Status |
+| :--- | :--- | :--- |
+| **Graduação** | ADS (Análise e Desenvolvimento de Sistemas) | 🟡 Em andamento |
+| **Curso Técnico** | ADS (Análise e Desenvolvimento de Sistemas)  | 🟢 Concluído |
+
+
+
+### tecnologias  ##web
+[![My Skills](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)
+
+[projeto](https://www.teste-site.vps8301.panel.icontainer.cloud/)
+
+
+
 <!--
 **becomalmsteen/becomalmsteen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
