@@ -1,5 +1,8 @@
-## Hi there 👋
-
+## Hello WORLD👋
+## BORA CODAR?
+![café](https://horadecodar.com.br/wp-content/uploads/2023/04/Linguagem-Python-1024x680.jpg)
+## JÁ TA PRONTO?
+![café](https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original)
 <!--
 **becomalmsteen/becomalmsteen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
