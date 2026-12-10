@@ -15,13 +15,39 @@
 
 
 
-### tecnologias  
+### tecnologias e projetos  
 ## web
 [![My Skills](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)
 
-[projeto](https://www.teste-site.vps8301.panel.icontainer.cloud/)
+[projeto1](https://www.teste-site.vps8301.panel.icontainer.cloud/)
 
 [![My Skills](https://skillicons.dev/icons?i=js,vite,tailwind,css,nginx,mysql,)](https://skillicons.dev)
+
+[projeto2](https://ponto-da-tapioca.vps8301.panel.icontainer.cloud/menu)
+
+[![My Skills](https://skillicons.dev/icons?i=php,html,css,mysql,)](https://skillicons.dev)
+
+[porjeto3](https://polly-senai.vps8301.panel.icontainer.cloud/equipamentos.php)
+
+--------
+## mobile
+[![My Skills](https://skillicons.dev/icons?i=react,sqlite,)](https://skillicons.dev)
+
+[projeto1]()
+
+[![My Skills](https://skillicons.dev/icons?i=flutter,dart,sqlite,)](https://skillicons.dev)
+
+[projeto2]()
+
+[![My Skills](https://skillicons.dev/icons?i=flutter,dart,supabase,)](https://skillicons.dev)
+
+[projeto3]()
+
+-------
+## Backend e API
+
+[![My Skills](https://skillicons.dev/icons?i=python,fastapi,supabase,)](https://skillicons.dev)
+
 
 <!--
 **becomalmsteen/becomalmsteen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
