@@ -2,7 +2,7 @@
 ## BORA CODAR?
 <img src="https://horadecodar.com.br/wp-content/uploads/2023/04/Linguagem-Python-1024x680.jpg" width="100">
 
-## JÁ TA PRONTO?
+## JÁ TA PRONTO!
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" width="100">
 
 --------
