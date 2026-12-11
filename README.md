@@ -1,9 +1,9 @@
-## Hello WORLD👋
+
 ## BORA CODAR?
-<img src="https://horadecodar.com.br/wp-content/uploads/2023/04/Linguagem-Python-1024x680.jpg" width="200">
+<img src="https://horadecodar.com.br/wp-content/uploads/2023/04/Linguagem-Python-1024x680.jpg" width="100">
 
 ## JÁ TA PRONTO?
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" width="200">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" width="100">
 
 --------
 
@@ -21,7 +21,7 @@
 
 [projeto1](https://www.teste-site.vps8301.panel.icontainer.cloud/)
 
-[![My Skills](https://skillicons.dev/icons?i=js,vite,tailwind,css,nginx,mysql,)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,vite,tailwind,ts,nginx,mysql,)](https://skillicons.dev)
 
 [projeto2](https://ponto-da-tapioca.vps8301.panel.icontainer.cloud/menu)
 
